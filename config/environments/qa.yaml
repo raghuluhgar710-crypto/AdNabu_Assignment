@@ -1,0 +1,6 @@
+base_url: "https://adnabu-store-assignment1.myshopify.com/password"
+store_password: "AdNabuQA"
+browser: "chrome"
+headless: false
+implicit_wait: 5
+explicit_wait: 15
